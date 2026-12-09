@@ -85,7 +85,7 @@ As conexões usam HTTPS. As senhas são guardadas em hash. Os anexos só podem s
 
 ## 7. Menores de idade
 
-O Siz Garage é voltado a adultos, com 18 anos ou mais. Ele não é direcionado a menores de 18 anos, e não coletamos intencionalmente informações pessoais de menores de idade. Se você acredita que um menor de idade nos forneceu informações pessoais, escreva para o endereço abaixo, e nós as apagaremos.
+O Siz Garage é voltado a pessoas com 16 anos ou mais. Ele não é direcionado a menores de 16 anos, e não coletamos intencionalmente informações pessoais de menores de idade. Se você acredita que um menor de idade nos forneceu informações pessoais, escreva para o endereço abaixo, e nós as apagaremos.
 
 ## 8. Seus direitos na LGPD
 

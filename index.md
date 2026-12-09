@@ -85,7 +85,7 @@ Connections use HTTPS. Passwords are stored hashed. Attachments are reachable on
 
 ## 7. Minors
 
-Siz Garage is meant for adults, aged 18 and over. It is not directed to anyone under 18, and we do not knowingly collect personal information from minors. If you believe a minor has given us personal information, contact us at the address below and we will delete it.
+Siz Garage is meant for people aged 16 and over. It is not directed to anyone under 16, and we do not knowingly collect personal information from minors. If you believe a minor has given us personal information, contact us at the address below and we will delete it.
 
 ## 8. Your rights under the LGPD
 
