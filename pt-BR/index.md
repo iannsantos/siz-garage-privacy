@@ -6,7 +6,7 @@ lang: pt-BR
 
 # Política de Privacidade: Siz Garage
 
-**Última atualização:** 08/12/2026
+**Última atualização:** 12/12/2026
 
 **Desenvolvedor:** studio3lcris
 **App:** Siz Garage (pacote Android `com.studio3lcris.sizgarage` e a versão web)
@@ -50,14 +50,14 @@ Estas empresas tratam dados em nosso nome, apenas para o app funcionar:
 
 | Prestador | O que faz | Dados que trata |
 | --- | --- | --- |
-| Neon | Banco de dados, hospedado na Amazon Web Services em São Paulo, Brasil | Sua conta e tudo o que você registra, exceto os arquivos anexados |
+| Neon | Banco de dados e armazenamento de arquivos, hospedados na Amazon Web Services em Ohio, Estados Unidos | Sua conta, tudo o que você registra e os arquivos anexados |
 | Resend | Envia os e-mails de redefinição de senha e de exclusão da conta | Seu e-mail e o conteúdo desses e-mails |
 | Tailscale | Repassa a conexão criptografada entre o app e o nosso servidor | Endereços IP e metadados da conexão; o conteúdo continua criptografado |
 | Google (Google Play) | Distribui o app Android | O que o Google Play coleta conforme a própria política: https://policies.google.com/privacy |
 
-**Nosso servidor.** Durante a fase de testes atual, o servidor do app, a versão web e os arquivos anexados funcionam em um equipamento operado pelo desenvolvedor, e não por uma empresa de hospedagem. Os arquivos anexados ficam guardados nele.
+**Nosso servidor.** Durante a fase de testes atual, o servidor do app e a versão web funcionam em um equipamento operado pelo desenvolvedor, e não por uma empresa de hospedagem.
 
-Se passarmos a usar outro prestador de hospedagem ou de armazenamento, atualizaremos esta lista antes da mudança. Resend, Tailscale e Google podem tratar dados fora do Brasil, inclusive nos Estados Unidos, com as próprias salvaguardas.
+Se passarmos a usar outro prestador de hospedagem ou de armazenamento, atualizaremos esta lista antes da mudança. O Neon guarda seus dados nos Estados Unidos. Resend, Tailscale e Google também podem tratar dados fora do Brasil, inclusive nos Estados Unidos, com as próprias salvaguardas.
 
 ## 4. Por quanto tempo guardamos
 

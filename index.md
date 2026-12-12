@@ -6,7 +6,7 @@ lang: en
 
 # Privacy Policy: Siz Garage
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-12
 
 **Developer:** studio3lcris
 **App:** Siz Garage (Android package `com.studio3lcris.sizgarage`, and the web version)
@@ -50,14 +50,14 @@ These companies process data on our behalf, only to run the app:
 
 | Provider | What it does | Data it handles |
 | --- | --- | --- |
-| Neon | Database, hosted on Amazon Web Services in São Paulo, Brazil | Your account and everything you record, except attachment files |
+| Neon | Database and file storage, hosted on Amazon Web Services in Ohio, United States | Your account, everything you record and your attachment files |
 | Resend | Sends the password reset and account deletion emails | Your email address and the content of those emails |
 | Tailscale | Relays the encrypted connection between the app and our server | IP addresses and connection metadata; the content stays encrypted |
 | Google (Google Play) | Distributes the Android app | What Google Play collects under its own policy: https://policies.google.com/privacy |
 
-**Our server.** During the current testing phase, the app's server, the web version and the attachment files run on hardware operated by the developer, not by a hosting company. Attachment files are stored there.
+**Our server.** During the current testing phase, the app's server and the web version run on hardware operated by the developer, not by a hosting company.
 
-If we move to another hosting or storage provider, we will update this list before the move. Resend, Tailscale and Google may process data outside Brazil, including in the United States, under their own safeguards.
+If we move to another hosting or storage provider, we will update this list before the move. Neon stores your data in the United States. Resend, Tailscale and Google may also process data outside Brazil, including in the United States, under their own safeguards.
 
 ## 4. How long we keep it
 
